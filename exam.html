@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css" />
+        <link rel="stylesheet" href="exam.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">
+        <i class="fa-solid fa-graduation-cap"></i>
+        <h2>Exam Manager</h2>
+      </div>
+
+      <div class="profile">
+        <i class="fa-solid fa-circle-user"></i>
+      </div>
+    </nav>
+
+    <div class="container">
+      <aside class="sidebar">
+        <div class="sidebar-top">
+          <ul>
+            <li>
+              <a href="index.html">
+                <i class="fa-solid fa-chart-line"></i>
+                Dashboard
+              </a>
+            </li>
+
+            <li>
+              <a href="exam.html" class="active">
+                <i class="fa-solid fa-file-lines"></i>
+                Exams
+              </a>
+            </li>
+
+            <li>
+              <a href="reports.html">
+                <i class="fa-solid fa-chart-column"></i>
+                Reports
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Bottom Menu -->
+        <div class="sidebar-bottom">
+          <ul>
+            <li>
+              <a href="settings.html">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+              </a>
+            </li>
+
+            <li>
+              <a href="login.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+              </a>
+            </li>
+          </ul>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <div class="dashboard-header">
+          <h1>Exams</h1>
+          <p>Create and manage all examinations.</p>
+        </div>
+
+        <button id="createExamBtn" class="create-btn">
+          <i class="fa-solid fa-plus"></i> Create Exam
+        </button>
+          <div id="examContainer"></div>
+        <!-- Modal -->
+        <div id="examModal" class="modal" >
+          <div class="modal-content">
+            <div class="modal-header">
+              <h2 id="modalTitle">Create New Exam</h2>
+              <span id="closeModal">&times;</span>
+            </div>
+
+            <form id="examForm">
+              <div class="input-group">
+                <label>Exam Title</label>
+                <input type="text" id="examTitle" placeholder="Model Exam" />
+              </div>
+
+              <div class="input-group">
+                <label>Subject</label>
+                <input type="text" id="subject" placeholder="English" />
+              </div>
+
+              <div class="input-group">
+                <label>Class & Division</label>
+                <select id="classDivision">
+                  <option>Select Class</option>
+                  <option>10 A</option>
+                  <option>10 B</option>
+                  <option>10 C</option>
+                  <option>9 A</option>
+                  <option>9 B</option>
+                   <option>8 A</option>
+                  <option>8 B</option>
+                </select>
+              </div>
+
+              <div class="row">
+                <div class="input-group">
+                  <label>Total Mark</label>
+                  <input type="number" id="totalMark" placeholder="100" />
+                </div>
+
+                <div class="input-group">
+                  <label>Pass Mark</label>
+                  <input type="number" id="passMark" placeholder="40" />
+                </div>
+              </div>
+
+              <div class="input-group">
+                <label>Exam Date</label>
+                <input type="date" id="examDate" />
+              </div>
+
+              <div class="btn-group">
+                <button type="button" id="closeBtn">Cancel</button>
+                <button type="submit" id="saveExam">Create Exam</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="JS/exam.js"></script>
+  </body>
+</html>

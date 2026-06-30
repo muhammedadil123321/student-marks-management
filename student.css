@@ -1,0 +1,226 @@
+.main-container{
+    background-color: white;
+}
+.exam-info{
+display:flex;
+padding:20px;
+margin-left:20px;
+gap:180px;
+}
+
+.subject-info{
+    display:flex;
+    align-items: center;
+    gap:20px;
+ 
+    
+}
+.subject-info i{
+    font-size: 26px;
+   background-color: #e8f0fe;
+  color: #2563eb;
+  padding:15px;
+}
+.exam-details {
+    display: flex;
+    gap:60px;
+    
+}
+
+.detail-box {
+
+    border-left: 2px solid black;
+    padding-left: 20px;
+}
+
+
+.student-actions{
+    margin:25px 0;
+}
+
+.add-student-btn{
+    padding:12px 22px;
+    border:none;
+    background:#2563eb;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.student-form-container{
+    display:none;
+    position:fixed;
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+    
+    background:#fff;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+    
+    max-width: 400px;
+    width:100%;
+    z-index: 1000;
+
+}
+
+
+
+.form-header{
+    margin-bottom:20px;
+}
+
+.form-header h2{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:#2563eb;
+}
+
+.input-group{
+    display:flex;
+    flex-direction:column;
+    margin-bottom:18px;
+}
+
+.input-group label{
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+.input-group input{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.mark-input{
+    display:flex;
+}
+
+.mark-input input{
+    flex:1;
+    border-radius:8px 0 0 8px;
+}
+
+.mark-input span{
+    width:80px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border:1px solid #ccc;
+    border-left:none;
+    border-radius:0 8px 8px 0;
+    font-weight:bold;
+}
+
+.form-buttons{
+    display:flex;
+    gap:15px;
+    margin-top:20px;
+}
+
+.save-btn{
+    flex:1;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.save-btn{
+    background:#2563eb;
+    color:white;
+}
+.close-btn{
+    flex:1;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:whitesmoke;
+    color:black;
+    cursor:pointer;
+}
+
+
+.student-table {
+    margin-top: 30px;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,.08);
+}
+.student-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.student-table thead {
+    background: #2563eb;
+    color: white;
+}
+
+.student-table th {
+    padding: 16px;
+    text-align: center;
+    font-size: 15px;
+}
+.student-table td {
+    padding: 18px;
+    text-align: center;
+    border-bottom: 1px solid #ececec;
+    font-size: 15px;
+}
+
+.student-table tbody tr:hover {
+    background: #f8fbff;
+}
+.pass {
+    display: inline-block;
+    padding: 6px 15px;
+    background: #dcfce7;
+    color: #15803d;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 14px;
+}
+.fail {
+    display: inline-block;
+    padding:0px;
+    background: #fee2e2;
+    color: #dc2626;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 14px;
+}
+.edit-btn,
+.delete-btn {
+   padding: 6px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 0 4px;
+    transition: .3s;
+}
+.edit-btn {
+    border: 1px solid #2563eb;
+    color: #2563eb;
+    background: white;
+}
+
+.edit-btn:hover {
+    background: #2563eb;
+    color: white;
+}
+.delete-btn {
+    border: 1px solid #ef4444;
+    background-color:#FEF2F2;
+  color:#DC2626;
+}
+
+
+

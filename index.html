@@ -23,60 +23,47 @@
     </nav>
 
     <div class="container">
-    <aside class="sidebar">
-
-    <!-- Top Menu -->
-   <div class="sidebar-top">
-    <ul>
-
-        <li>
-            <a href="index.html" class="active">
+      <aside class="sidebar">
+        <!-- Top Menu -->
+        <div class="sidebar-top">
+          <ul>
+            <li>
+              <a href="index.html" class="active">
                 <i class="fa-solid fa-chart-line"></i>
                 Dashboard
-            </a>
-        </li>
+              </a>
+            </li>
 
-        <li>
-            <a href="exam.html">
+            <li>
+              <a href="exam.html">
                 <i class="fa-solid fa-file-lines"></i>
                 Exams
-            </a>
-        </li>
+              </a>
+            </li>
 
-        <li>
-            <a href="reports.html">
-                <i class="fa-solid fa-chart-column"></i>
-                Reports
-            </a>
-        </li>
+          
+          </ul>
+        </div>
 
-    </ul>
-</div>
-
-    <!-- Bottom Menu -->
-    <div class="sidebar-bottom">
-
-        <ul>
-
+        <!-- Bottom Menu -->
+        <div class="sidebar-bottom">
+          <ul>
             <li>
-                <a href="settings.html">
-                    <i class="fa-solid fa-gear"></i>
-                    Settings
-                </a>
+              <a href="settings.html">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+              </a>
             </li>
 
             <li>
-                <a href="login.html">
-                    <i class="fa-solid fa-right-from-bracket"></i>
-                    Logout
-                </a>
+              <a href="login.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+              </a>
             </li>
-
-        </ul>
-
-    </div>
-
-</aside>
+          </ul>
+        </div>
+      </aside>
 
       <main class="main-content">
         <div class="dashboard-header">
@@ -92,7 +79,7 @@
 
             <div class="card-content">
               <h3>Total Students</h3>
-              <h2>130</h2>
+              <h2 id="totalstudent">120</h2>
             </div>
           </div>
 
@@ -103,7 +90,7 @@
 
             <div class="card-content">
               <h3>Passed Students</h3>
-              <h2>95</h2>
+              <h2 id="passedstudents">95</h2>
             </div>
           </div>
 
@@ -114,20 +101,15 @@
 
             <div class="card-content">
               <h3>Failed Students</h3>
-              <h2>25</h2>
+              <h2 id="failedstudents">25</h2>
             </div>
           </div>
-          <div class="card">
-            <div class="card-icon4">
-              <i class="fa-solid fa-chart-simple"></i>
-            </div>
-            <div class="card-content">
-              <h3>Avg .Percentage</h3>
-              <h2>25</h2>
-            </div>
-          </div>
+          
         </div>
       </main>
     </div>
+    
+        <script src="JS/index.js"></script>
+   
   </body>
 </html>
